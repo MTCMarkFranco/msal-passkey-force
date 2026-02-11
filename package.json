@@ -24,7 +24,7 @@
     "@azure/msal-node": "^2.16.3",
     "@simplewebauthn/browser": "^13.2.0",
     "@simplewebauthn/server": "^13.2.1",
-    "axios": "^1.6.0",
+    "axios": "^1.13.5",
     "base64url": "^3.0.1",
     "cors": "^2.8.5",
     "dotenv": "^16.6.1",
